@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mazuli Smart Projects apresenta as novidades do Autodesk Moldflow 2027: IA integrada, otimização de canais de refrigeração, efeitos 3D de cantos e muito mais.">
+    <meta name="keywords" content="Moldflow 2027, Autodesk, Mazuli, injeção de plásticos, simulação, moldes, engenharia, CAE">
+    <title>Moldflow 2027 | Mazuli Smart Projects - O Futuro da Simulação de Injeção</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="loader-ring">
+            <div class="loader-ring-inner"></div>
+        </div>
+        <span class="loader-text">MAZULI</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="https://www.mazuli.com.br" class="nav-logo" id="nav-logo">
+                <img src="images/mazuli_logo_nav.png" alt="Mazuli Smart Projects" class="logo-img">
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero" class="nav-link">Início</a></li>
+                <li><a href="#features" class="nav-link">Novidades</a></li>
+                <li><a href="#ai-assistant" class="nav-link">IA Integrada</a></li>
+                <li><a href="#highlights" class="nav-link">Destaques</a></li>
+                <li><a href="#contact" class="nav-link">Contato</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-particles" id="hero-particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge" data-animate="fade-up">
+                <span class="badge-dot"></span>
+                NOVO LANÇAMENTO 2027
+            </div>
+            <h1 class="hero-title" data-animate="fade-up" data-delay="100">
+                <span class="hero-line">Autodesk</span>
+                <span class="hero-line hero-gradient">Moldflow 2027</span>
+            </h1>
+            <p class="hero-subtitle" data-animate="fade-up" data-delay="200">
+                O futuro da simulação de injeção chegou. Inteligência Artificial integrada, 
+                otimização avançada de refrigeração e precisão sem precedentes em predições de empenamento.
+            </p>
+            <div class="hero-cta" data-animate="fade-up" data-delay="300">
+                <a href="#features" class="btn btn-primary" id="btn-explore">
+                    <span>Explorar Novidades</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                    </svg>
+                </a>
+                <a href="https://www.mazuli.com.br/contact-5" class="btn btn-outline" id="btn-contact-hero">
+                    <span>Fale com um Especialista</span>
+                </a>
+            </div>
+            <div class="hero-stats" data-animate="fade-up" data-delay="400">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="7">0</span>
+                    <span class="stat-label">Novos Recursos</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">IA</span>
+                    <span class="stat-label">Integrada</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">3D</span>
+                    <span class="stat-label">Efeitos de Canto</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image" data-animate="fade-left" data-delay="200">
+            <div class="hero-image-glow"></div>
+            <img src="images/hero_moldflow.png" alt="Moldflow 2027 - Simulação Avançada de Injeção" id="hero-img" loading="eager">
+        </div>
+        <div class="hero-scroll-indicator" id="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section id="features" class="features-section">
+        <div class="section-container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">NOVIDADES</span>
+                <h2 class="section-title">O que há de novo no<br><span class="text-gradient">Moldflow 2027</span></h2>
+                <p class="section-description">
+                    De inteligência artificial avançada a otimizações revolucionárias em refrigeração e malhas, 
+                    descubra como o Moldflow 2027 está redefinindo a simulação de injeção de plásticos.
+                </p>
+            </div>
+            <div class="features-grid">
+                <!-- Feature 1: AI Assistant -->
+                <div class="feature-card feature-card-large" data-animate="fade-up" data-delay="100" id="feature-ai">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2a2 2 0 0 1 2 2c0 .74-.4 1.39-1 1.73V7h1a7 7 0 0 1 7 7h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1.27A7 7 0 0 1 14 23h-4a7 7 0 0 1-6.73-4H2a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h1a7 7 0 0 1 7-7h1V5.73c-.6-.34-1-.99-1-1.73a2 2 0 0 1 2-2z"/>
+                            <circle cx="9" cy="15" r="1"/>
+                            <circle cx="15" cy="15" r="1"/>
+                        </svg>
+                    </div>
+                    <span class="feature-badge">TECH PREVIEW</span>
+                    <h3 class="feature-title">Autodesk Assistant<br>Inteligência Artificial</h3>
+                    <p class="feature-description">
+                        Um parceiro inteligente integrado diretamente ao Moldflow. Responde suas dúvidas, 
+                        interpreta resultados de simulação e executa tarefas complexas de forma mais eficiente.
+                    </p>
+                    <div class="feature-highlights">
+                        <span class="highlight-tag">Chat integrado</span>
+                        <span class="highlight-tag">Análise de resultados</span>
+                        <span class="highlight-tag">Tech Preview</span>
+                    </div>
+                </div>
+
+                <!-- Feature 2: Cooling Optimization -->
+                <div class="feature-card" data-animate="fade-up" data-delay="200" id="feature-cooling">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2v20M2 12h20M12 2l4 4M12 2L8 4M12 22l4-4M12 22l-4-2M2 12l4-4M2 12l2 4M22 12l-4-4M22 12l-2 4"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Otimização de Refrigeração</h3>
+                    <p class="feature-description">
+                        Suporte ao método "Drill and Plug" — canais de refrigeração retos e manufaturáveis com balanceamento térmico automático.
+                    </p>
+                </div>
+
+                <!-- Feature 3: 3D Corner Effects -->
+                <div class="feature-card" data-animate="fade-up" data-delay="300" id="feature-corner">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Efeitos 3D de Cantos</h3>
+                    <p class="feature-description">
+                        Precisão aprimorada em predições de empenamento 3D para geometrias complexas, considerando restrições do molde nos cantos.
+                    </p>
+                </div>
+
+                <!-- Feature 4: GIF Export -->
+                <div class="feature-card" data-animate="fade-up" data-delay="400" id="feature-gif">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/>
+                            <line x1="7" y1="2" x2="7" y2="22"/>
+                            <line x1="17" y1="2" x2="17" y2="22"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <line x1="2" y1="7" x2="7" y2="7"/>
+                            <line x1="2" y1="17" x2="7" y2="17"/>
+                            <line x1="17" y1="7" x2="22" y2="7"/>
+                            <line x1="17" y1="17" x2="22" y2="17"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Exportação em GIF</h3>
+                    <p class="feature-description">
+                        Exporte animações de simulação diretamente em formato GIF. Compartilhe resultados em relatórios e apresentações com facilidade.
+                    </p>
+                </div>
+
+                <!-- Feature 5: Solver Enhancements -->
+                <div class="feature-card" data-animate="fade-up" data-delay="500" id="feature-solver">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Solver Aprimorado</h3>
+                    <p class="feature-description">
+                        Tensão residual aprimorada, hot runners corrigidos e cálculo preciso de peso por cavidade.
+                    </p>
+                </div>
+
+                <!-- Feature 6: Mesh Enhancements -->
+                <div class="feature-card" data-animate="fade-up" data-delay="600" id="feature-mesh">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/>
+                            <line x1="12" y1="22" x2="12" y2="15.5"/>
+                            <polyline points="22 8.5 12 15.5 2 8.5"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Malha Refinada</h3>
+                    <p class="feature-description">
+                        Refinamento otimizado de malha 3D ao redor das regiões de gate para melhor precisão na simulação.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Assistant Deep Dive -->
+    <section id="ai-assistant" class="ai-section">
+        <div class="section-container">
+            <div class="ai-content-wrapper">
+                <div class="ai-image-side" data-animate="fade-right">
+                    <div class="ai-image-frame">
+                        <div class="ai-image-glow"></div>
+                        <img src="images/ai_assistant.png" alt="Autodesk Assistant - IA integrada ao Moldflow 2027" loading="lazy">
+                    </div>
+                </div>
+                <div class="ai-text-side" data-animate="fade-left" data-delay="200">
+                    <span class="section-tag">INTELIGÊNCIA ARTIFICIAL</span>
+                    <h2 class="section-title">
+                        Conheça o<br><span class="text-gradient">Autodesk Assistant</span>
+                    </h2>
+                    <p class="ai-description">
+                        Pela primeira vez, a inteligência artificial chega integrada ao Moldflow. O Autodesk Assistant 
+                        é seu parceiro inteligente que entende o contexto das suas simulações e oferece respostas 
+                        precisas em tempo real.
+                    </p>
+                    <ul class="ai-features-list">
+                        <li class="ai-feature-item" data-animate="fade-up" data-delay="300">
+                            <div class="ai-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Conversação Natural</h4>
+                                <p>Faça perguntas sobre seus resultados em linguagem natural e receba respostas contextualizadas.</p>
+                            </div>
+                        </li>
+                        <li class="ai-feature-item" data-animate="fade-up" data-delay="400">
+                            <div class="ai-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="11" cy="11" r="8"/>
+                                    <path d="M21 21l-4.35-4.35"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Interpretação de Resultados</h4>
+                                <p>A IA analisa automaticamente os resultados da simulação e identifica pontos críticos.</p>
+                            </div>
+                        </li>
+                        <li class="ai-feature-item" data-animate="fade-up" data-delay="500">
+                            <div class="ai-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Automação de Tarefas</h4>
+                                <p>Execute tarefas complexas de simulação com comandos simples via assistente inteligente.</p>
+                            </div>
+                        </li>
+                        <li class="ai-feature-item" data-animate="fade-up" data-delay="600">
+                            <div class="ai-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/>
+                                    <line x1="4" y1="22" x2="4" y2="15"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Exportação JSON (aiassistant)</h4>
+                                <p>Extraia dados-chave de simulação em formato JSON para análises avançadas com IA.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Section -->
+    <section id="highlights" class="highlights-section">
+        <div class="section-container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">DESTAQUES TÉCNICOS</span>
+                <h2 class="section-title">Precisão e Performance<br><span class="text-gradient">em Outro Nível</span></h2>
+            </div>
+            <div class="highlights-grid">
+                <!-- Highlight 1 -->
+                <div class="highlight-card" data-animate="fade-up" data-delay="100" id="highlight-cooling">
+                    <div class="highlight-image">
+                        <img src="images/cooling_optimization.png" alt="Otimização de canais de refrigeração Drill and Plug" loading="lazy">
+                        <div class="highlight-overlay"></div>
+                    </div>
+                    <div class="highlight-content">
+                        <h3>Refrigeração Drill and Plug</h3>
+                        <p>
+                            O novo módulo de otimização de refrigeração agora suporta o método tradicional "Drill and Plug". 
+                            O sistema automaticamente equilibra a distribuição de calor garantindo que os canais mantenham 
+                            seções retas e fabricáveis por furação, reduzindo custo e complexidade de manufatura.
+                        </p>
+                        <div class="highlight-stats">
+                            <div class="hl-stat">
+                                <span class="hl-stat-icon">⚡</span>
+                                <span>Balanceamento térmico automático</span>
+                            </div>
+                            <div class="hl-stat">
+                                <span class="hl-stat-icon">🏭</span>
+                                <span>Canais manufaturáveis</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Highlight 2 -->
+                <div class="highlight-card" data-animate="fade-up" data-delay="200" id="highlight-warpage">
+                    <div class="highlight-image">
+                        <img src="images/warpage_3d.png" alt="Efeitos 3D de cantos para predição de empenamento" loading="lazy">
+                        <div class="highlight-overlay"></div>
+                    </div>
+                    <div class="highlight-content">
+                        <h3>Efeitos 3D de Cantos</h3>
+                        <p>
+                            Melhoria dramática na precisão das predições de empenamento 3D para peças com geometrias complexas. 
+                            Leva em consideração a contração induzida pela restrição do molde na direção da espessura, 
+                            especialmente nas regiões de cantos.
+                        </p>
+                        <div class="highlight-stats">
+                            <div class="hl-stat">
+                                <span class="hl-stat-icon">📐</span>
+                                <span>Precisão em geometrias complexas</span>
+                            </div>
+                            <div class="hl-stat">
+                                <span class="hl-stat-icon">🎯</span>
+                                <span>Contração na espessura</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Highlight 3 -->
+                <div class="highlight-card" data-animate="fade-up" data-delay="300" id="highlight-mesh">
+                    <div class="highlight-image">
+                        <img src="images/mesh_enhancement.png" alt="Refinamento de malha na região do gate" loading="lazy">
+                        <div class="highlight-overlay"></div>
+                    </div>
+                    <div class="highlight-content">
+                        <h3>Malha 3D Refinada no Gate</h3>
+                        <p>
+                            Refinamento aprimorado de malha 3D especificamente ao redor das regiões de gate, 
+                            resultando em melhor transferência de temperatura do fundido e maior precisão geral da simulação. 
+                            Resultados mais confiáveis com menor necessidade de ajustes manuais.
+                        </p>
+                        <div class="highlight-stats">
+                            <div class="hl-stat">
+                                <span class="hl-stat-icon">🔬</span>
+                                <span>Precisão aprimorada no gate</span>
+                            </div>
+                            <div class="hl-stat">
+                                <span class="hl-stat-icon">🌡️</span>
+                                <span>Melhor transferência térmica</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solver Section -->
+    <section class="solver-section">
+        <div class="section-container">
+            <div class="solver-grid">
+                <div class="solver-text" data-animate="fade-right">
+                    <span class="section-tag">SOLVER APRIMORADO</span>
+                    <h2 class="section-title">Melhorias no<br><span class="text-gradient">Motor de Cálculo</span></h2>
+                    <p class="solver-description">
+                        O solver do Moldflow 2027 recebeu melhorias significativas que impactam diretamente 
+                        a precisão e confiabilidade de suas simulações.
+                    </p>
+                </div>
+                <div class="solver-cards" data-animate="fade-left" data-delay="200">
+                    <div class="solver-card" id="solver-residual">
+                        <div class="solver-card-number">01</div>
+                        <h4>Tensão Residual</h4>
+                        <p>Melhor concordância entre predições de empenamento Dual Domain/Midplane e 3D, permitindo resultados mais consistentes entre os métodos de análise.</p>
+                    </div>
+                    <div class="solver-card" id="solver-hotrunner">
+                        <div class="solver-card-number">02</div>
+                        <h4>Hot Runners</h4>
+                        <p>Configurações de temperatura do aquecedor externo agora são corretamente consideradas nos cálculos, eliminando discrepâncias anteriores.</p>
+                    </div>
+                    <div class="solver-card" id="solver-weight">
+                        <div class="solver-card-number">03</div>
+                        <h4>Peso por Cavidade</h4>
+                        <p>Os resultados agora reportam o peso real por cavidade individual, em vez de um valor multiplicado, simplificando validações.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section - Why Mazuli -->
+    <section id="contact" class="cta-section">
+        <div class="cta-bg-pattern"></div>
+        <div class="section-container">
+            <div class="cta-content" data-animate="fade-up">
+                <span class="section-tag">MAZULI SMART PROJECTS</span>
+                <h2 class="cta-title">
+                    Pronto para explorar o<br>
+                    <span class="text-gradient">Moldflow 2027?</span>
+                </h2>
+                <p class="cta-description">
+                    A Mazuli é especialista em estudos reológicos com Autodesk Moldflow. 
+                    Nossa equipe está preparada para ajudá-lo a explorar todos os novos recursos 
+                    e maximizar a qualidade dos seus projetos de moldes de injeção.
+                </p>
+                <div class="cta-features">
+                    <div class="cta-feature">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                        <span>Especialistas em Moldflow</span>
+                    </div>
+                    <div class="cta-feature">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                        <span>Atendimento 24h</span>
+                    </div>
+                    <div class="cta-feature">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                        <span>Projetos para Grandes Marcas</span>
+                    </div>
+                    <div class="cta-feature">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                        <span>Presença em 5 Países</span>
+                    </div>
+                </div>
+                <div class="cta-buttons">
+                    <a href="https://www.mazuli.com.br/contact-5" class="btn btn-primary btn-large" id="btn-contact-cta">
+                        <span>Entre em Contato</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.mazuli.com.br" class="btn btn-outline btn-large" id="btn-site">
+                        <span>Visite nosso Site</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/mazuli_logo_nav.png" alt="Mazuli Smart Projects" class="footer-logo-img">
+                    <p class="footer-description">
+                        Soluções inteligentes e processos integrados, fazem nossa entrega ser de alta performance.
+                    </p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="https://www.mazuli.com.br/a-mazuli">A Mazuli</a></li>
+                        <li><a href="https://www.mazuli.com.br/c%C3%B3pia-a-mazuli">Cases SMART</a></li>
+                        <li><a href="https://www.mazuli.com.br/blog">Blog</a></li>
+                        <li><a href="https://www.mazuli.com.br/contact-5">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="#">Projetos de Moldes</a></li>
+                        <li><a href="#">Estudos Reológicos</a></li>
+                        <li><a href="#">Modelamento de Produtos</a></li>
+                        <li><a href="#">Estudos de Cinemática</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <p>Tel: (47) 98895-8320</p>
+                    <p>Email: <a href="mailto:engenharia@mazuli.com.br">engenharia@mazuli.com.br</a></p>
+                    <div class="footer-offices">
+                        <div class="office">
+                            <strong>MATRIZ</strong>
+                            <p>Av. Rolf West, 277<br>Bom Retiro - Joinville/SC</p>
+                        </div>
+                        <div class="office">
+                            <strong>FILIAL</strong>
+                            <p>Av. Alexandre Rizzo, 820<br>Desvio Rizzo - Caxias do Sul/RS</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2027 Mazuli Smart Projects. Todos os direitos reservados.</p>
+                <p class="footer-disclaimer">Autodesk e Moldflow são marcas registradas da Autodesk, Inc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
